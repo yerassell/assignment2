@@ -95,4 +95,3 @@ func (s *Server) handleStats(w http.ResponseWriter, r *http.Request) {
 		UptimeSeconds: int64(time.Since(s.started).Seconds()),
 	})
 }
-
